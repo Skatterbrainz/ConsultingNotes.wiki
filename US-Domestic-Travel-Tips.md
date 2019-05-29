@@ -48,14 +48,24 @@
 * USB thumb drives
 * Twist-ties or Velcro ties
 
-## Airlines
+## Airlines / Airports
 
 * Sign-up for bonus/reward programs early
 * Sign-up for TSA PreCheck or Global PreCheck
 * Avoid check-in baggage if possible (especially for shorter trips)
 * Gate-check carry-on bags to lighten your load (and save money)
+* Keep driver's license and ticket handy. Everything else in your carry-on or backpack
+  * Gets through TSA screening faster
+* Earbuds!!!
+* Long flights (4 hrs or longer)
+  * Get aisle seat or exit row if possible
+  * Neck pillow
+  * Download Netflix movies before flying
+  * Update and download podcasts
+  * Bring sweater/sweatshirt/pullover in case plane is chilly
+  * Pack snack bars and a bottle of water
 
-# Hotels
+## Hotels
 
 * Sign-up for bonus/reward programs early
 * Check-in early (via app)
@@ -70,12 +80,7 @@
   * If anything is broken or unsatisfactory: ask for another room
 * Tip each day for room service
 
-## Exercise
-
-## Transportation
-
-### Cars and Ride Sharing
-
 ### Public Transportation
 
-### On the Ground
+* Subways, trains, buses, scooters, etc.
+* Walk as much as possible (best for health)
