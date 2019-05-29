@@ -23,3 +23,8 @@ Whatever your diet happens to be, assuming that it's healthy and works for you, 
   * Travel time to the customer office
 * Use music or white noise to drown outside noise if needed
 * Avoid caffeine and other stimulants within 6 hours of bed time
+
+## Drinking
+
+* For every drink, consume an equal amount of clean/filtered water before going to sleep
+* Extra vitamin B12 next morning
